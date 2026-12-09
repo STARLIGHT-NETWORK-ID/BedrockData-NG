@@ -311,6 +311,14 @@
             {
                 "meta": 47,
                 "name": "minecraft:arrow"
+            },
+            {
+                "meta": 48,
+                "name": "minecraft:arrow"
+            },
+            {
+                "meta": 49,
+                "name": "minecraft:arrow"
             }
         ]
     },
@@ -406,6 +414,7 @@
             "minecraft:carrot_on_a_stick",
             "minecraft:warped_fungus_on_a_stick",
             "minecraft:snowball",
+            "minecraft:ice_ball",
             "minecraft:wind_charge",
             "minecraft:shears",
             "minecraft:flint_and_steel",
@@ -736,6 +745,14 @@
             {
                 "meta": 46,
                 "name": "minecraft:potion"
+            },
+            {
+                "meta": 47,
+                "name": "minecraft:potion"
+            },
+            {
+                "meta": 48,
+                "name": "minecraft:potion"
             }
         ]
     },
@@ -927,6 +944,14 @@
             {
                 "meta": 46,
                 "name": "minecraft:splash_potion"
+            },
+            {
+                "meta": 47,
+                "name": "minecraft:splash_potion"
+            },
+            {
+                "meta": 48,
+                "name": "minecraft:splash_potion"
             }
         ]
     },
@@ -1117,6 +1142,14 @@
             },
             {
                 "meta": 46,
+                "name": "minecraft:lingering_potion"
+            },
+            {
+                "meta": 47,
+                "name": "minecraft:lingering_potion"
+            },
+            {
+                "meta": 48,
                 "name": "minecraft:lingering_potion"
             }
         ]

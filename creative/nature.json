@@ -82,11 +82,13 @@
             "minecraft:cinnabar",
             "minecraft:polished_cinnabar",
             "minecraft:sulfur",
-            "minecraft:polished_sulfur",
             {
                 "block_states": "CgAACBMAcG90ZW50X3N1bGZ1cl9zdGF0ZQMAZHJ5AA==",
                 "name": "minecraft:potent_sulfur"
-            }
+            },
+            "minecraft:polished_sulfur",
+            "minecraft:calcite",
+            "minecraft:polished_calcite"
         ]
     },
     {
@@ -164,6 +166,14 @@
             {
                 "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
                 "name": "minecraft:stripped_mangrove_log"
+            },
+            {
+                "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
+                "name": "minecraft:poplar_log"
+            },
+            {
+                "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
+                "name": "minecraft:stripped_poplar_log"
             },
             {
                 "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
@@ -264,6 +274,14 @@
             },
             {
                 "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
+                "name": "minecraft:poplar_wood"
+            },
+            {
+                "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
+                "name": "minecraft:stripped_poplar_wood"
+            },
+            {
+                "block_states": "CgAACAsAcGlsbGFyX2F4aXMBAHkA",
                 "name": "minecraft:cherry_wood"
             },
             {
@@ -341,6 +359,18 @@
             },
             {
                 "block_states": "CgAAAQ4AcGVyc2lzdGVudF9iaXQAAQoAdXBkYXRlX2JpdAAA",
+                "name": "minecraft:red_poplar_leaves"
+            },
+            {
+                "block_states": "CgAAAQ4AcGVyc2lzdGVudF9iaXQAAQoAdXBkYXRlX2JpdAAA",
+                "name": "minecraft:orange_poplar_leaves"
+            },
+            {
+                "block_states": "CgAAAQ4AcGVyc2lzdGVudF9iaXQAAQoAdXBkYXRlX2JpdAAA",
+                "name": "minecraft:yellow_poplar_leaves"
+            },
+            {
+                "block_states": "CgAAAQ4AcGVyc2lzdGVudF9iaXQAAQoAdXBkYXRlX2JpdAAA",
                 "name": "minecraft:cherry_leaves"
             },
             {
@@ -391,6 +421,10 @@
             {
                 "block_states": "CgAAAQcAaGFuZ2luZwADDwBwcm9wYWd1bGVfc3RhZ2UAAAAAAA==",
                 "name": "minecraft:mangrove_propagule"
+            },
+            {
+                "block_states": "CgAAAQcAYWdlX2JpdAAA",
+                "name": "minecraft:poplar_sapling"
             },
             {
                 "block_states": "CgAAAQcAYWdlX2JpdAAA",
@@ -484,7 +518,8 @@
             "minecraft:short_dry_grass",
             "minecraft:tall_dry_grass",
             "minecraft:bush",
-            "minecraft:nether_sprouts"
+            "minecraft:nether_sprouts",
+            "minecraft:red_shrub"
         ]
     },
     {
@@ -656,6 +691,12 @@
             "minecraft:packed_ice",
             "minecraft:blue_ice",
             {
+                "block_states": "CgAAAwMAYWdlAAAAAAA=",
+                "name": "minecraft:brittle_ice"
+            },
+            "minecraft:icicle",
+            "minecraft:ice_crystal",
+            {
                 "block_states": "CgAAAQsAY292ZXJlZF9iaXQAAwYAaGVpZ2h0AAAAAAA=",
                 "name": "minecraft:snow_layer"
             },
@@ -719,7 +760,6 @@
                 "block_states": "CgAACBQAbWluZWNyYWZ0OmJsb2NrX2ZhY2UCAHVwAA==",
                 "name": "minecraft:small_amethyst_bud"
             },
-            "minecraft:calcite",
             {
                 "block_states": "CgAACBMAZHJpcHN0b25lX3RoaWNrbmVzcwMAdGlwAQcAaGFuZ2luZwEA",
                 "name": "minecraft:sulfur_spike"
@@ -760,7 +800,8 @@
             {
                 "block_states": "CgAAAxIAaHVnZV9tdXNocm9vbV9iaXRzDwAAAAA=",
                 "name": "minecraft:mushroom_stem"
-            }
+            },
+            "minecraft:shelf_mushroom"
         ]
     },
     {
@@ -892,6 +933,7 @@
             "minecraft:bogged_spawn_egg",
             "minecraft:camel_husk_spawn_egg",
             "minecraft:drowned_spawn_egg",
+            "minecraft:frostbite_spawn_egg",
             "minecraft:husk_spawn_egg",
             "minecraft:parched_spawn_egg",
             "minecraft:skeleton_spawn_egg",
@@ -932,8 +974,7 @@
             "minecraft:zombie_pigman_spawn_egg",
             "minecraft:enderman_spawn_egg",
             "minecraft:endermite_spawn_egg",
-            "minecraft:shulker_spawn_egg",
-            "minecraft:sulfur_cube_spawn_egg"
+            "minecraft:shulker_spawn_egg"
         ]
     },
     {
@@ -954,7 +995,10 @@
                 "block_states": "CgAAAwMAYWdlAAAAAAA=",
                 "name": "minecraft:chorus_flower"
             },
-            "minecraft:chorus_plant",
+            {
+                "block_states": "CgAAARkAbWluZWNyYWZ0OmNvbm5lY3Rpb25fZG93bgABGQBtaW5lY3JhZnQ6Y29ubmVjdGlvbl9lYXN0AAEaAG1pbmVjcmFmdDpjb25uZWN0aW9uX25vcnRoAAEaAG1pbmVjcmFmdDpjb25uZWN0aW9uX3NvdXRoAAEXAG1pbmVjcmFmdDpjb25uZWN0aW9uX3VwAAEZAG1pbmVjcmFmdDpjb25uZWN0aW9uX3dlc3QAAA==",
+                "name": "minecraft:chorus_plant"
+            },
             "minecraft:chorus_fruit",
             "minecraft:popped_chorus_fruit",
             "minecraft:sponge",
@@ -1009,21 +1053,6 @@
         "group_name": "",
         "items": [
             "minecraft:reinforced_deepslate"
-        ]
-    },
-    {
-        "group_icon": null,
-        "group_name": "",
-        "items": [
-            "minecraft:sulfur",
-            "minecraft:polished_sulfur",
-            "minecraft:chiseled_sulfur",
-            "minecraft:sulfur_bricks",
-            "minecraft:potent_sulfur",
-            "minecraft:cinnabar",
-            "minecraft:polished_cinnabar",
-            "minecraft:chiseled_cinnabar",
-            "minecraft:cinnabar_bricks"
         ]
     }
 ]
